@@ -6,4 +6,4 @@ We are working hard on it..
 
 Let's take a look at the Chinese document first
 
-![image](https://github.com/XBridgeX/KWO/image/screenshort.png)
+![image](https://github.com/XBridgeX/KWO/blob/master/image/screenshort.png)
