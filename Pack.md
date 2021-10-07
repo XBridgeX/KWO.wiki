@@ -27,6 +27,8 @@ KWO用于Websocket传输的json格式
 
 ## 玩家加入服务器
 
+✌️ player join
+
 ``` json
 {
     "type":"pack",
@@ -39,6 +41,7 @@ KWO用于Websocket传输的json格式
 
 ## 玩家离开服务器
 
+👋 player left
 
 ``` json
 {
@@ -52,6 +55,7 @@ KWO用于Websocket传输的json格式
 
 ## 玩家聊天
 
+💬 player chat
 
 ``` json
 {
